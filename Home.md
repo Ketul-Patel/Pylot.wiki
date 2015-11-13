@@ -7,7 +7,7 @@ Table of Contents
 
 [2. Installation Instructions](https://github.com/Ketul-Patel/Pylot/wiki/2.-Installation-Instructions)
 
-[3. Getting Started](https://github.com/Ketul-Patel/Pylot/wiki/3.-Getting-Started)(Coming Soon!)
+[3. Getting Started](https://github.com/Ketul-Patel/Pylot/wiki/3.-Getting-Started) (Coming Soon!)
 
 [4. General Topics](https://github.com/Ketul-Patel/Pylot/wiki/4.-General-Topics)
 
