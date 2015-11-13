@@ -1,8 +1,8 @@
-Welcome to the Pylot wiki!
+## Welcome to the Pylot wiki!
 
 First, get started by [installing Pylot](https://github.com/Ketul-Patel/Pylot/wiki/2.-Installation-Instructions).
 
-Table of Contents
+##Table of Contents
 [1. Welcome](https://github.com/Ketul-Patel/Pylot/wiki/1.-Welcome)
 
 [2. Installation Instructions](https://github.com/Ketul-Patel/Pylot/wiki/2.-Installation-Instructions)
